@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Modifier un étudiant</title>
+</head>
+<body>
+    <h2>Modifier un étudiant</h2>
+    <form action="modifier_traitement.php" method="post">
+        Matricule :
+        <input type="text" name="matricule" required>
+        <br><br>
+        Nouveau nom :
+        <input type="text" name="nom" required>
+        <br><br>
+        Nouveau prénom :
+        <input type="text" name="prenom" required>
+        <br><br>
+        Nouvelle date de naissance :
+        <input type="date" name="date_naissance" required>
+        <br><br>
+        Nouvel email :
+        <input type="email" name="email" required>
+        <br><br>
+        Filière :
+        <select name="id_filiere" required>
+            <option value="">Choisir une filière</option>
+            <option value="1">SRT</option>
+            <option value="2">D2A</option>
+            <option value="3">MPCI</option>
+            <option value="4">IJ</option>
+            <option value="5">SG</option>
+            <option value="6">ECOMA</option>
+        </select>
+        <br><br>
+        Niveau :
+        <select name="id_niveau" required>
+            <option value="">Choisir un niveau</option>
+            <option value="1">L1</option>
+            <option value="2">L2</option>
+            <option value="3">L3</option>
+        </select>
+        <br><br>
+        <button type="submit">Modifier</button>
+    </form>
+</body>
+</html>

@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Supprimer un étudiant</title>
+</head>
+<body>
+    <h2>Supprimer un étudiant</h2>
+    <form action="supprimer_traitement.php" method="post">
+        Matricule :
+        <input type="text" name="matricule" required>
+        <br><br>
+        <button type="submit"
+        onclick="return confirm('Voulez-vous vraiment supprimer cet étudiant ?')">
+            Supprimer
+        </button>
+    </form>
+</body>
+</html>
